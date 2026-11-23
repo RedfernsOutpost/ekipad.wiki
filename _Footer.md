@@ -1,0 +1,1 @@
+Ekipad · [Help & Support](https://redfernsoutpost.com/ekipad/) · [Privacy Policy](https://redfernsoutpost.com/ekipad/privacy/) · Not affiliated with Apple or Microsoft; product names belong to their owners.
