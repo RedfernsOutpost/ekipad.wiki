@@ -15,6 +15,7 @@ returns to the pad.
 | **Haptics** 振動 | ON · OFF | A tap on every button press, plus rumble from games played with the virtual controller |
 | **Appearance** 外観 | SYSTEM · LIGHT · DARK | Light or dark look. SYSTEM follows the iPhone's setting. |
 | **Theme** 色 | AMBER · GREEN LED · ICE · SAKURA | Colour of the boards, lights and accents. Player colours from the Mac stay the same. |
+| **Icon** 印 *(1.1 and later)* | THEME · STANDARD | THEME gives the home-screen icon the theme colour; STANDARD keeps the orange icon. iOS shows a short note each time the icon changes. |
 | **Rings** 輪 | MAC TRACK · THEME | The rings around the sticks and buttons. MAC TRACK uses your player colour from the Mac (red for Track 1, blue for Track 2…); THEME uses the theme colour. |
 | **Details** 装飾 | CLEAN · TRAIN DETAILS | CLEAN keeps the pad plain. TRAIN DETAILS adds panel seams, rivets and screws to the background. |
 | **Layout** 配置 | Your layouts, then New · Edit · Copy · Rename · Delete | Tap a layout to use it. See [Layouts](Layouts). |
