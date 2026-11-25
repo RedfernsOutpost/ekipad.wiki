@@ -15,7 +15,7 @@ Ekipad Host turns them into a virtual game controller or into keyboard and mouse
 | App | Where | Needs |
 |---|---|---|
 | **Ekipad Host** for Mac (free) | [Latest release on GitHub](https://github.com/RedfernsOutpost/ekipad/releases/latest) | macOS 14 or later. The virtual game controller needs macOS 15. |
-| **Ekipad** for iPhone | Coming to the App Store | iOS 17 or later |
+| **Ekipad** for iPhone | [App Store](https://apps.apple.com/app/id6838139422) | iOS 17 or later |
 
 Ekipad Host is signed with Developer ID and notarized by Apple. It isn't on the Mac App Store, because the
 Mac App Store doesn't allow apps that create a virtual game controller or send keyboard and mouse input.
